@@ -26,7 +26,7 @@ Plus a **lessons file** for recording mistakes and insights that should change f
 
 ```bash
 # Clone the repo
-git clone https://github.com/user/cc-persist.git
+git clone https://github.com/xlwhh7-droid/cc-persist.git
 
 # Run setup in your project directory
 bash cc-persist/setup.sh /path/to/your/project
